@@ -1,0 +1,178 @@
+
+
+/* نفس الأساس */
+.management-container {
+  padding: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+  background:whitesmoke;
+}
+
+/*  نخلي أي table جوه container يتنسق */
+.management-container table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/*  الهيدر */
+.management-container th {
+  padding: 15px;
+  color: #64748b;
+  font-weight: 500;
+  border-bottom: 1px solid #f1f5f9;
+  text-align: left;
+}
+
+/*  البيانات */
+.management-container td {
+  padding: 15px;
+  color: #1e293b;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+/*  email */
+.management-container td:nth-child(2) {
+  color: #64748b;
+}
+
+/*  status */
+.management-container td:nth-child(5) {
+  font-weight: 500;
+  
+}
+
+/*  button */
+.management-container button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+/* زر verify */
+/* .management-container button {
+  background-color: #0078E5;
+  color: white;
+
+} */
+
+/* hover */
+.management-container button:hover {
+  opacity: 0.9;
+}
+
+/*  View all */
+.view-toggle {
+  margin-top: 15px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.view-toggle span {
+  cursor: pointer;
+  color: #0078E5;
+  font-weight: 500;
+}
+
+
+
+
+/* الحالة */
+.status {
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/*  No */
+.status.no {
+  background-color: #fee2e2; /* light red */
+  color: #dc2626;
+  font-weight: 500;
+  font-size: medium;
+}
+
+/*  Yes */
+.status.yes {
+  background-color: #dcfce7; /* light green */
+  color: #16a34a;
+  font-weight: 500;
+  font-size: medium;
+}
+
+/* زرار Verify */
+.verify-btn {
+  background-color: #0078E5;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* زرار Delete */
+.delete-btn {
+  background-color: #ef4444 ;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* hover */
+.verify-btn:hover {
+  opacity: 0.9;
+}
+
+.delete-btn:hover {
+  opacity: 0.9;
+}
+
+
+
+/* Unique additions for Worker side */
+.worker-avatar {
+  background-color: #3b82f6 !important; /* Blue for workers vs purple for clients */
+}
+
+.specialty-tag {
+  background: #eff6ff;
+  color: #1d4ed8;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.status-pending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.email-subtext {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+/* Ensure these standard buttons match ClientManagementPage.css */
+.btn-restore {
+  background-color: #10b981;
+  color: white;
+}
+
+.btn-suspend {
+  background-color: #ef4444;
+  color: white;
+}
+
+.action-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
